@@ -20,6 +20,12 @@ artifacts:
   capabilities/integration-app-capability-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
   changelog/integration-app-changelog.yml:
     method: searched
     evidence: declared in the artifact
@@ -149,6 +155,9 @@ artifacts:
   heartbeat/2026-11-06.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-13.yml:
+    method: unknown
+    evidence: no authorship recorded
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -158,7 +167,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -222,6 +231,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-02T082323.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/integration-app-lifecycle.yml:
@@ -369,9 +381,21 @@ artifacts:
   openapi/integration-app-workspaceelementssearch-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  overlays/integration-app-appsuniverse-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
   overlays/integration-app-membrane-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/integration-app-packages-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
+  overlays/integration-app-packagesuniverse-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
+  overlays/integration-app-universe-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
   packages/integration-app-packages.yml:
     method: searched
     evidence: declared in the artifact
