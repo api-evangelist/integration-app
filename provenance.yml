@@ -8,6 +8,9 @@ artifacts:
   a2a/integration-app-agent-card.json:
     method: unknown
     evidence: no authorship recorded
+  agent-payments/integration-app-agent-payments.yml:
+    method: unknown
+    evidence: no authorship recorded
   agentic-access/integration-app-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
@@ -16,6 +19,9 @@ artifacts:
     evidence: declared in the artifact
   authentication/integration-app-authentication.yml:
     method: searched
+    evidence: declared in the artifact
+  billing-api/integration-app-billing-api.yml:
+    method: derived
     evidence: declared in the artifact
   capabilities/integration-app-capability-edges.yml:
     method: unknown
@@ -161,6 +167,9 @@ artifacts:
   heartbeat/2026-11-20.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-27.yml:
+    method: unknown
+    evidence: no authorship recorded
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -170,7 +179,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-13T214628.yml:
+  kin/checks-2026-11-28T064118.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -242,12 +251,21 @@ artifacts:
   kin/score-2026-11-13T214628.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-21T055149.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-28T064118.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/integration-app-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
   llms/integration-app-llms.txt:
     method: searched
     evidence: 'derive-llms-provenance.py: harvested'
+  marketplaces/integration-app-marketplaces.yml:
+    method: searched
+    evidence: declared in the artifact
   mcp/integration-app-mcp.yml:
     method: unknown
     evidence: no authorship recorded
@@ -387,26 +405,158 @@ artifacts:
   openapi/integration-app-workspaceelementssearch-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  overlays/integration-app-act-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/integration-app-actionrunlogs-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/integration-app-actions-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/integration-app-app-event-subscriptions-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/integration-app-appdataschemas-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/integration-app-appeventlogrecords-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/integration-app-appeventtypes-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/integration-app-appsuniverse-api-certification-overlay.yaml:
     method: derived
+    evidence: declared in the artifact
+  overlays/integration-app-appsuniverse-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/integration-app-checkpoints-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/integration-app-connectedproducts-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/integration-app-connections-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/integration-app-connectors-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/integration-app-connectorsuniverse-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/integration-app-customers-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/integration-app-data-collections-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/integration-app-data-links-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/integration-app-data-sources-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/integration-app-datalinktables-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/integration-app-exportmembraneinterfaces-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/integration-app-external-apps-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/integration-app-external-event-subscriptions-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/integration-app-externalapilogs-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/integration-app-externaleventlogrecords-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/integration-app-externaleventpulls-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/integration-app-externaleventtypes-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/integration-app-field-mappings-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/integration-app-files-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/integration-app-flow-runs-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/integration-app-flows-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/integration-app-importmembraneinterfaces-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/integration-app-incomingwebhooksreader-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/integration-app-integrations-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/integration-app-logs-api-phrasing-overlay.yaml:
+    method: generated
     evidence: declared in the artifact
   overlays/integration-app-membrane-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/integration-app-orgworkspaces-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/integration-app-orgworkspacestransfer-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/integration-app-packages-api-certification-overlay.yaml:
     method: derived
+    evidence: declared in the artifact
+  overlays/integration-app-packages-api-phrasing-overlay.yaml:
+    method: generated
     evidence: declared in the artifact
   overlays/integration-app-packagesuniverse-api-certification-overlay.yaml:
     method: derived
     evidence: declared in the artifact
+  overlays/integration-app-packagesuniverse-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/integration-app-public-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/integration-app-search-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/integration-app-sessions-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/integration-app-tools-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/integration-app-universe-api-certification-overlay.yaml:
     method: derived
+    evidence: declared in the artifact
+  overlays/integration-app-universe-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/integration-app-workspaceelementssearch-api-phrasing-overlay.yaml:
+    method: generated
     evidence: declared in the artifact
   packages/integration-app-packages.yml:
     method: searched
     evidence: declared in the artifact
   plans/integration-app-plans-pricing.yml:
     method: searched
+    evidence: declared in the artifact
+  price-history/integration-app-price-history.yml:
+    method: derived
     evidence: declared in the artifact
   rate-limits/integration-app-rate-limits.yml:
     method: searched
